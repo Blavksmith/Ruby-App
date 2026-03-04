@@ -1,4 +1,8 @@
 class MyhomeController < ApplicationController
-  def pages 
+  def page
+  end
+
+  def abt
+
   end
 end

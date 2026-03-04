@@ -12,4 +12,6 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # -> myhome controller, and also page method
   root "myhome#page"
+  get 'about', to: 'myhome#about'
+
 end
